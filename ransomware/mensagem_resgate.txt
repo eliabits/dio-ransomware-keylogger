@@ -1,0 +1,30 @@
+========================================
+       SIMULACAO DE RANSOMWARE
+========================================
+
+ATENCAO: SIMULACAO EDUCACIONAL!
+
+Seus arquivos foram criptografados
+durante um experimento controlado.
+
+Este projeto demonstra como funciona
+a criptografia utilizada em ataques
+de ransomware.
+
+INFORMACOES:
+- Ambiente: Kali Linux
+- Linguagem: Python
+- Biblioteca: Cryptography (Fernet)
+- Arquivos: Somente arquivos ficticios
+- Originais: Preservados
+
+RECUPERACAO:
+Os arquivos podem ser recuperados
+utilizando a chave criptografica local.
+
+NAO HOUVE PERDA DE DADOS.
+
+========================================
+       FIM DA SIMULACAO
+========================================
+

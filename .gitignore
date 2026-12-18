@@ -1,0 +1,16 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Chave criptográfica da simulação
+testes/chave.key
+
+# Arquivos criptografados e restaurados
+*.enc
+*.restaurado.txt
+
+# Registro local do keylogger
+keylogger/registro.txt
